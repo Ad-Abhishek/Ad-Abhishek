@@ -106,6 +106,7 @@ Co-Founder & CTO @ Drona Intelligence | Software Engineer | Blockchain & Web3 | 
 
 - 💼 LinkedIn: https://www.linkedin.com/in/abhishek-adhikarii/
 - 📧 Email: abhishek.adhikari276@gmail.com
+             abhishek.adhikari@lagrandee.edu.np
 
 ---
 
